@@ -1,5 +1,5 @@
 /**
- * One-time notice about the Google Jules turndown.
+ * Google Jules の終了を知らせる、一度だけの通知
  */
 import * as vscode from "vscode";
 
@@ -23,10 +23,17 @@ export async function showSunsetNoticeOnce(
     // 通知が閉じられるまで待つ間に別ウィンドウで再表示されないよう、先に記録する
     await context.globalState.update(SUNSET_NOTICE_KEY, true);
 
-    const selection = await vscode.window.showWarningMessage(
-      SUNSET_NOTICE_MESSAGE,
-      LEARN_MORE,
-    );
+    let selection: string | undefined;
+    try {
+      selection = await vscode.window.showWarningMessage(
+        SUNSET_NOTICE_MESSAGE,
+        LEARN_MORE,
+      );
+    } catch (error) {
+      // 表示できなかった場合は、次回の起動で再試行する
+      await context.globalState.update(SUNSET_NOTICE_KEY, undefined);
+      throw error;
+    }
     if (selection === LEARN_MORE) {
       await vscode.env.openExternal(vscode.Uri.parse(SUNSET_ANNOUNCEMENT_URL));
     }

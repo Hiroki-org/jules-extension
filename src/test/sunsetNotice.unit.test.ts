@@ -58,11 +58,21 @@ suite("sunsetNotice Unit Tests", () => {
     );
   });
 
-  test("通知に失敗しても例外を投げないこと", async () => {
+  test("表示に失敗しても例外を投げず、次回に再試行すること", async () => {
     warningStub.rejects(new Error("boom"));
 
     await assert.doesNotReject(() => showSunsetNoticeOnce(context));
+    await showSunsetNoticeOnce(context);
 
-    assert.strictEqual(warningStub.callCount, 1);
+    assert.strictEqual(warningStub.callCount, 2);
+  });
+
+  test("告知ページを開けなくても通知済みのままにすること", async () => {
+    warningStub.resolves("Learn More");
+    openExternalStub.rejects(new Error("boom"));
+
+    await assert.doesNotReject(() => showSunsetNoticeOnce(context));
+
+    assert.strictEqual(state.get(SUNSET_NOTICE_KEY), true);
   });
 });
