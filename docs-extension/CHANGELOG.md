@@ -4,7 +4,23 @@ All notable changes to the "jules-extension" extension will be documented in thi
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
-## [Unreleased]
+## [1.7.0] - 2027-01-01
+
+Final release. Google announced that Jules would shut down on December 31, 2026, so this extension is no longer maintained.
+
+最終版です。Google が Jules を 2026年12月31日に終了すると発表したため、この拡張機能のメンテナンスを終了します。
+
+### Added
+
+- Show a one-time notice about the Jules shutdown. / Jules の終了を一度だけ通知するようにしました。
+
+### Changed
+
+- Marked the extension as discontinued in the README and the Marketplace description. / README と Marketplace の説明文に終了を明記しました。
+
+## [1.1.3] - [1.6.3]
+
+See [GitHub Releases](https://github.com/Hiroki-org/jules-extension/releases).
 
 ### Performance
 

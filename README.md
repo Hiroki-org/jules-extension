@@ -1,10 +1,17 @@
 # Jules Extension for VSCode
 
+> [!IMPORTANT]
+> **This project has ended.** Google announced that Jules would become read-only after November 11, 2026 and shut down on December 31, 2026 ([official announcement](https://jules.google/docs/changelog/)). This extension depends on the Jules API, so it is no longer maintained and v1.7.0 is its final release. You can safely uninstall it. Thank you to everyone who used it and contributed!
+>
+> **このプロジェクトは終了しました。** Google は、Jules を 2026年11月11日より後は読み取り専用とし、2026年12月31日に終了すると発表しました（[公式の告知](https://jules.google/docs/changelog/)）。この拡張機能は Jules API に依存しているため、メンテナンスを終了し、v1.7.0 を最終版とします。アンインストールしていただいて問題ありません。これまで利用・貢献してくださった皆さま、ありがとうございました！
+
+The rest of this README is kept as a record of how the extension worked.
+
 [![Installs](https://badgen.net/vs-marketplace/i/HirokiMukai.jules-extension?color=blue)](https://marketplace.visualstudio.com/items?itemName=HirokiMukai.jules-extension)
 [![Built with Jules](https://img.shields.io/badge/Built%20with-Jules-715cd7?link=https://jules.google)](https://jules.google)
 [![CI](https://img.shields.io/github/actions/workflow/status/Hiroki-org/jules-extension/ci.yml?branch=main&label=CI&logo=githubactions&logoColor=white)](https://github.com/Hiroki-org/jules-extension/actions/workflows/ci.yml)
 [![codecov](https://codecov.io/gh/Hiroki-org/jules-extension/graph/badge.svg)](https://codecov.io/gh/Hiroki-org/jules-extension)
-[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat-square)](https://github.com/Hiroki-org/jules-extension/issues)
+[![Status: Discontinued](https://img.shields.io/badge/status-discontinued-red.svg?style=flat-square)](https://jules.google/docs/changelog/)
 
 Jules Extension is an extension that allows you to operate Google's AI coding agent **Jules** directly from within VSCode.
 Welcome an intelligent partner to your coding workflow.
@@ -141,15 +148,12 @@ This extension contributes the following settings:
 
 - [Marketplace](https://marketplace.visualstudio.com/items?itemName=HirokiMukai.jules-extension)
 - [GitHub Repository](https://github.com/Hiroki-org/jules-extension)
-- [Report Issues](https://github.com/Hiroki-org/jules-extension/issues)
 
 ## 🤝 Contribution
 
-This project is just getting started. We welcome all forms of contribution, including bug reports, feature suggestions, and pull requests!
-Please check the Issue Tracker and Pull Requests.
+This project has ended and no longer accepts issues or pull requests. The code stays available under the MIT license, so feel free to fork it.
 
-We welcome contributions, issues, and pull requests! English, Japanese, or any other languages are perfectly acceptable.
-コントリビューション、Issue、Pull Requestは日本語、英語、およびその他の言語のいずれでも歓迎します。(We welcome contributions, issues, and pull requests in Japanese, English, or any other languages.)
+このプロジェクトは終了したため、Issue と Pull Request の受け付けも終了しました。コードは MIT ライセンスのまま残しますので、自由にフォークしてください。
 
 ## 📝 License
 
