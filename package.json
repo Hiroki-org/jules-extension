@@ -393,7 +393,7 @@
     "@types/markdown-it": "^14.1.2",
     "@types/mocha": "^10.0.10",
     "@types/node": "22.x",
-    "@types/sanitize-html": "^2.16.1",
+    "@types/sanitize-html": "^2.16.2",
     "@types/sinon": "^17.0.0",
     "@types/vscode": "^1.105.0",
     "@typescript-eslint/eslint-plugin": "^8.65.0",
@@ -419,7 +419,7 @@
     "https-proxy-agent": "^7.0.6",
     "is-glob": "^4.0.3",
     "markdown-it": "^14.3.3",
-    "sanitize-html": "^2.18.1",
+    "sanitize-html": "^2.18.2",
     "shiki": "^4.0.2",
     "socks-proxy-agent": "^8.0.5"
   },
@@ -439,7 +439,8 @@
     "ip-address": "^10.7.4",
     "@humanfs/node": "^0.16.8",
     "@isaacs/nonrecursive-glob-match": "1.1.13",
-    "semver": "7.8.6"
+    "semver": "7.8.6",
+    "domutils": "4.1.2"
   },
   "resolutions": {
     "serialize-javascript": "^7.1.3",
@@ -457,7 +458,8 @@
     "ip-address": "^10.7.4",
     "@humanfs/node": "^0.16.8",
     "@isaacs/nonrecursive-glob-match": "1.1.13",
-    "semver": "7.8.6"
+    "semver": "7.8.6",
+    "domutils": "4.1.2"
   },
   "pnpm": {
     "overrides": {
@@ -478,7 +480,8 @@
       "ip-address": "^10.7.4",
       "@humanfs/node": "^0.16.8",
       "@isaacs/nonrecursive-glob-match": "1.1.13",
-      "semver": "7.8.6"
+      "semver": "7.8.6",
+      "domutils": "4.1.2"
     },
     "onlyBuiltDependencies": [
       "esbuild"
