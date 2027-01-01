@@ -4,7 +4,7 @@ All notable changes to the "jules-extension" extension will be documented in thi
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
-## [1.7.0] - 2027-01-01
+## [1.7.0] - 2027-01-02
 
 Final release. Google announced that Jules would shut down on December 31, 2026, so this extension is no longer maintained.
 

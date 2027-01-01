@@ -2,7 +2,7 @@
   "name": "jules-extension",
   "displayName": "Jules Extension",
   "description": "[Discontinued] Control Google Jules AI coding agent from VS Code. Google scheduled the Jules shutdown for December 31, 2026.",
-  "version": "1.6.3",
+  "version": "1.7.0",
   "publisher": "HirokiMukai",
   "license": "MIT",
   "icon": "icon.png",
