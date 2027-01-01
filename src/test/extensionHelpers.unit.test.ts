@@ -1,6 +1,7 @@
 import * as assert from "assert";
 import * as sinon from "sinon";
 import * as vscode from "vscode";
+import { SUNSET_NOTICE_KEY } from "../sunsetNotice";
 import { Activity } from "../types";
 import {
   Session,
@@ -939,6 +940,9 @@ suite("Extension helper unit tests", () => {
           get: localSandbox.stub().callsFake((key) => {
             if (key === 'selected-source') {
               return undefined;
+            }
+            if (key === SUNSET_NOTICE_KEY) {
+              return true;
             }
             return {};
           }),

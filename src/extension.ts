@@ -78,6 +78,7 @@ import {
   sendMessage as sendMessageToApi,
 } from "./sessionUtils";
 import { registerInlineCommands } from "./inlineCommands";
+import { showSunsetNoticeOnce } from "./sunsetNotice";
 
 // Constants
 const VIEW_DETAILS_ACTION = "View Details";
@@ -2831,6 +2832,7 @@ export async function executeDeleteSessionCommand(
 
 export function activate(context: vscode.ExtensionContext) {
   console.log("Jules Extension is now active");
+  void showSunsetNoticeOnce(context);
 
   // プロキシ検出と設定
   const proxy = detectProxy();
