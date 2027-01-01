@@ -29,7 +29,9 @@ jobs:
         shell: bash
         # CVE-2026-93687 has no patched release and is reachable only through
         # @vscode/test-cli's dev-only watcher with repository-controlled globs.
-        # package.json scopes the audit exception to that CVE.
+        # CVE-2026-162270 (glob includeChildMatches:false) is fixed only in glob 15,
+        # which breaks the dev-only @vscode/test-cli runner; nothing here uses that option.
+        # package.json scopes the audit exceptions to those CVEs.
         run: pnpm audit --audit-level=moderate
 
       - name: Type Check
